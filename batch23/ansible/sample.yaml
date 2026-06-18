@@ -1,0 +1,11 @@
+number = 1234
+string = "Hello, Ansible!"
+list = [1, 2, 3, 4, 5]
+teachers:
+  -aws
+  -linux
+
+  address:
+    city: "Pune"
+    state: "Karve Nagar"
+    zip: "10001"
